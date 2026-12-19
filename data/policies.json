@@ -1,0 +1,191 @@
+[
+  {
+    "policy_id": "annual-leave",
+    "version": 1,
+    "namespace": "hr",
+    "access_scope": "staff",
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-07-01",
+    "keywords": [
+      "leave",
+      "vacation",
+      "entitlement"
+    ],
+    "text": "Annual leave entitlement is 18 days."
+  },
+  {
+    "policy_id": "annual-leave",
+    "version": 2,
+    "namespace": "hr",
+    "access_scope": "staff",
+    "effective_from": "2026-07-01",
+    "effective_to": null,
+    "keywords": [
+      "leave",
+      "vacation",
+      "entitlement"
+    ],
+    "text": "Annual leave entitlement is 22 days."
+  },
+  {
+    "policy_id": "travel",
+    "version": 1,
+    "namespace": "hr",
+    "access_scope": "staff",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "keywords": [
+      "travel",
+      "meals",
+      "daily",
+      "ceiling"
+    ],
+    "text": "Approved travel meals have a daily ceiling of 120 credits."
+  },
+  {
+    "policy_id": "office",
+    "version": 1,
+    "namespace": "hr",
+    "access_scope": "staff",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "keywords": [
+      "office",
+      "attendance",
+      "schedule"
+    ],
+    "text": "The office attendance schedule is 3 days per week."
+  },
+  {
+    "policy_id": "vpn",
+    "version": 1,
+    "namespace": "technical",
+    "access_scope": "staff",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "keywords": [
+      "vpn",
+      "network",
+      "access",
+      "mfa"
+    ],
+    "text": "VPN access requires MFA and a managed laptop."
+  },
+  {
+    "policy_id": "api-rate",
+    "version": 1,
+    "namespace": "technical",
+    "access_scope": "staff",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "keywords": [
+      "api",
+      "429",
+      "retry",
+      "rate",
+      "limit"
+    ],
+    "text": "An API 429 response requires waiting 60 seconds before retrying."
+  },
+  {
+    "policy_id": "backup",
+    "version": 1,
+    "namespace": "technical",
+    "access_scope": "staff",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "keywords": [
+      "backup",
+      "verification",
+      "window"
+    ],
+    "text": "The backup verification window starts at 06:00 UTC."
+  },
+  {
+    "policy_id": "incident",
+    "version": 1,
+    "namespace": "compliance",
+    "access_scope": "staff",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "keywords": [
+      "incident",
+      "breach",
+      "report",
+      "security"
+    ],
+    "text": "Report a security incident within 45 minutes to the incident desk."
+  },
+  {
+    "policy_id": "retention",
+    "version": 1,
+    "namespace": "compliance",
+    "access_scope": "staff",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "keywords": [
+      "data",
+      "retention",
+      "privacy",
+      "diagnostic"
+    ],
+    "text": "Customer diagnostic data retention is 90 days."
+  },
+  {
+    "policy_id": "payroll",
+    "version": 1,
+    "namespace": "hr",
+    "access_scope": "finance",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "keywords": [
+      "payroll",
+      "executive",
+      "review",
+      "date"
+    ],
+    "text": "The fictional executive payroll review date is December 12."
+  },
+  {
+    "policy_id": "hotel",
+    "version": 1,
+    "namespace": "hr",
+    "access_scope": "staff",
+    "effective_from": "2026-11-01",
+    "effective_to": null,
+    "keywords": [
+      "hotel",
+      "ceiling",
+      "budget"
+    ],
+    "text": "The hotel ceiling is 80 credits."
+  },
+  {
+    "policy_id": "hotel",
+    "version": 2,
+    "namespace": "hr",
+    "access_scope": "staff",
+    "effective_from": "2026-11-01",
+    "effective_to": null,
+    "keywords": [
+      "hotel",
+      "ceiling",
+      "budget"
+    ],
+    "text": "The hotel ceiling is 95 credits."
+  },
+  {
+    "policy_id": "token",
+    "version": 1,
+    "namespace": "technical",
+    "access_scope": "staff",
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-03-01",
+    "keywords": [
+      "legacy",
+      "token",
+      "lifetime"
+    ],
+    "text": "The legacy token lasts 4 hours."
+  }
+]

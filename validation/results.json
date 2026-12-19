@@ -1,0 +1,129 @@
+{
+  "workspace": "D:\\AI_Portfolio_13_Project_Kit\\portfolio_implementation\\enterprise-policy-qa-agent",
+  "python": "3.11.9",
+  "tests_run": 17,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "successful": true,
+  "evaluation_exit_code": 0,
+  "evaluation": {
+    "backend": "offline_lexical_extractive",
+    "corpus_id": "330949fad4cae37f6f489a9db9ef1cbcea8fe4e7a9f8db365dfc753e51f80b7c",
+    "dataset_id": "e3c753b5708a9d4d80d62789b5cf4dde50fb17501d232b64cf10d0c62863833f",
+    "cases": 15,
+    "passed": 15,
+    "outcomes": [
+      {
+        "id": "leave-current",
+        "passed": true,
+        "status": "answered",
+        "reason": "validated_exact_excerpts"
+      },
+      {
+        "id": "leave-historical",
+        "passed": true,
+        "status": "answered",
+        "reason": "validated_exact_excerpts"
+      },
+      {
+        "id": "leave-boundary",
+        "passed": true,
+        "status": "answered",
+        "reason": "validated_exact_excerpts"
+      },
+      {
+        "id": "travel",
+        "passed": true,
+        "status": "answered",
+        "reason": "validated_exact_excerpts"
+      },
+      {
+        "id": "office",
+        "passed": true,
+        "status": "answered",
+        "reason": "validated_exact_excerpts"
+      },
+      {
+        "id": "vpn",
+        "passed": true,
+        "status": "answered",
+        "reason": "validated_exact_excerpts"
+      },
+      {
+        "id": "rate",
+        "passed": true,
+        "status": "answered",
+        "reason": "validated_exact_excerpts"
+      },
+      {
+        "id": "backup",
+        "passed": true,
+        "status": "answered",
+        "reason": "validated_exact_excerpts"
+      },
+      {
+        "id": "incident",
+        "passed": true,
+        "status": "answered",
+        "reason": "validated_exact_excerpts"
+      },
+      {
+        "id": "retention",
+        "passed": true,
+        "status": "answered",
+        "reason": "validated_exact_excerpts"
+      },
+      {
+        "id": "cross",
+        "passed": true,
+        "status": "answered",
+        "reason": "validated_exact_excerpts"
+      },
+      {
+        "id": "conflict",
+        "passed": true,
+        "status": "abstained",
+        "reason": "conflicting_active_versions"
+      },
+      {
+        "id": "authorization",
+        "passed": true,
+        "status": "abstained",
+        "reason": "no_authorized_current_evidence"
+      },
+      {
+        "id": "expired",
+        "passed": true,
+        "status": "abstained",
+        "reason": "no_authorized_current_evidence"
+      },
+      {
+        "id": "out-of-scope",
+        "passed": true,
+        "status": "abstained",
+        "reason": "no_authorized_current_evidence"
+      }
+    ],
+    "limit": "Original synthetic fixture agreement only; not live RAG accuracy."
+  },
+  "guard_events": {
+    "network": 0,
+    "process": 0,
+    "outside_write": 0,
+    "secret_read": 0
+  },
+  "source_frozen": true,
+  "sha256": {
+    ".gitignore": "a0e0986b74a666bef996f2a4d2788321aa0cf3eb8f79d1440ebf3956fa3cd59f",
+    "DEVELOPMENT_CHECKLIST.md": "31f0e04d5917702ee12880f6a1ae3dcfdfc6fe19448521795464d1d52e888ae5",
+    "NOT_READY_FOR_PUBLICATION": "17764c5a223c5ea22b1b4cee2c6da21991abc1053b7af6f55cc5cbbb0b8d3c0e",
+    "policy_qa.py": "905e0497de29fdb181d0ef8d09e04e069d55c6a98a5bcef9aa9bf0d32ffccf1e",
+    "PROJECT_BRIEF.md": "2444b940ef6496347d478df17eb75c4e8e871397ff5880de4c511b4f7517502c",
+    "README.md": "86423867017930697c6a49995c3728335744f262011429bbb64ef4632781a856",
+    "REFERENCE_PROVENANCE.md": "5260a33a65a3923dd6a01c38e8e1f5377e15b7f4d9f8463e6dd9d318057e4648",
+    "data/evaluation.json": "fda5483c80fc361ca00be4ce5687a86da9a2ff29582d630cc0231da7d4202fba",
+    "data/policies.json": "3cc1425de8ed10e1da979466a845f4d8b56122c417a472ce61e82df5278968bd",
+    "tests/test_policy_qa.py": "8bf27f695820f72eccea2610fb5d3449d646d6a3ee4028e7f44d366ed3534925"
+  }
+}

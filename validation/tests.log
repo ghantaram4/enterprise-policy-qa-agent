@@ -1,0 +1,22 @@
+test_authorization_filters_before_grade_generation_and_trace (test_policy_qa.PolicyTests.test_authorization_filters_before_grade_generation_and_trace) ... ok
+test_bad_grade_cannot_fail_open (test_policy_qa.PolicyTests.test_bad_grade_cannot_fail_open) ... ok
+test_bad_query_date_and_scope_are_rejected (test_policy_qa.PolicyTests.test_bad_query_date_and_scope_are_rejected) ... ok
+test_changed_text_changes_hash_and_identity_collision_is_rejected (test_policy_qa.PolicyTests.test_changed_text_changes_hash_and_identity_collision_is_rejected) ... ok
+test_cli_evaluation_is_reproducible_and_missing_file_error_is_sanitized (test_policy_qa.PolicyTests.test_cli_evaluation_is_reproducible_and_missing_file_error_is_sanitized) ... ok
+test_corpus_and_chunk_ids_ignore_ingestion_order_and_duplicates (test_policy_qa.PolicyTests.test_corpus_and_chunk_ids_ignore_ingestion_order_and_duplicates) ... ok
+test_duplicate_json_keys_and_nonfinite_are_rejected (test_policy_qa.PolicyTests.test_duplicate_json_keys_and_nonfinite_are_rejected) ... ok
+test_empty_corpus_and_no_authorized_scopes_are_not_clean_answers (test_policy_qa.PolicyTests.test_empty_corpus_and_no_authorized_scopes_are_not_clean_answers) ... ok
+test_empty_grade_abstains (test_policy_qa.PolicyTests.test_empty_grade_abstains) ... ok
+test_expired_and_overlapping_versions_have_distinct_reasons (test_policy_qa.PolicyTests.test_expired_and_overlapping_versions_have_distinct_reasons) ... ok
+test_fifteen_labeled_cases_check_facts_versions_and_citations (test_policy_qa.PolicyTests.test_fifteen_labeled_cases_check_facts_versions_and_citations) ... ok
+test_known_fake_timeout_has_a_bounded_retry (test_policy_qa.PolicyTests.test_known_fake_timeout_has_a_bounded_retry) ... ok
+test_malformed_schemas_and_date_ranges_fail (test_policy_qa.PolicyTests.test_malformed_schemas_and_date_ranges_fail) ... ok
+test_prompt_injection_is_inert_and_not_given_any_tool (test_policy_qa.PolicyTests.test_prompt_injection_is_inert_and_not_given_any_tool) ... ok
+test_provider_script_is_detached_from_caller (test_policy_qa.PolicyTests.test_provider_script_is_detached_from_caller) ... ok
+test_real_citation_cannot_support_fabricated_text (test_policy_qa.PolicyTests.test_real_citation_cannot_support_fabricated_text) ... ok
+test_unknown_citation_never_returned_after_budget_exhaustion (test_policy_qa.PolicyTests.test_unknown_citation_never_returned_after_budget_exhaustion) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.042s
+
+OK

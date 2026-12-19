@@ -1,0 +1,28 @@
+{
+  "repository_name": "enterprise-policy-qa-agent",
+  "github_owner": "ghantaram4",
+  "module": "policy_qa",
+  "demo_arguments": [
+    "ask",
+    "How many annual leave days?",
+    "--as-of",
+    "2026-12-01",
+    "--scope",
+    "staff"
+  ],
+  "release_scope": "original_offline_mvp",
+  "implementation_commit": "888f764c007b8d7e61f03b17a637c663a586f5d2",
+  "description": "Offline policy Q&A with dated versions, scope filtering, exact excerpts and citation validation. No live LLM or vector database.",
+  "topics": [
+    "python",
+    "offline",
+    "rag",
+    "data-provenance",
+    "citations",
+    "synthetic-data"
+  ],
+  "prepared_license": "MIT",
+  "real_model_integration_complete": false,
+  "hosted_ci_executed": false,
+  "original_fixture_cases": 15
+}

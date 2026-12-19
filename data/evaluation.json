@@ -1,0 +1,225 @@
+[
+  {
+    "id": "leave-current",
+    "question": "How many annual leave days?",
+    "expected": {
+      "status": "answered",
+      "facts": [
+        "22 days"
+      ],
+      "citations": [
+        [
+          "annual-leave",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "leave-historical",
+    "question": "How many annual leave days?",
+    "as_of": "2026-04-01",
+    "expected": {
+      "status": "answered",
+      "facts": [
+        "18 days"
+      ],
+      "citations": [
+        [
+          "annual-leave",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "leave-boundary",
+    "question": "How many annual leave days?",
+    "as_of": "2026-07-01",
+    "expected": {
+      "status": "answered",
+      "facts": [
+        "22 days"
+      ],
+      "citations": [
+        [
+          "annual-leave",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "travel",
+    "question": "What is the travel meals daily ceiling?",
+    "expected": {
+      "status": "answered",
+      "facts": [
+        "120 credits"
+      ],
+      "citations": [
+        [
+          "travel",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "office",
+    "question": "What is the office attendance schedule?",
+    "expected": {
+      "status": "answered",
+      "facts": [
+        "3 days"
+      ],
+      "citations": [
+        [
+          "office",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "vpn",
+    "question": "What does VPN access require?",
+    "expected": {
+      "status": "answered",
+      "facts": [
+        "MFA",
+        "managed laptop"
+      ],
+      "citations": [
+        [
+          "vpn",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "rate",
+    "question": "API 429 retry waiting?",
+    "expected": {
+      "status": "answered",
+      "facts": [
+        "60 seconds"
+      ],
+      "citations": [
+        [
+          "api-rate",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "backup",
+    "question": "Backup verification window?",
+    "expected": {
+      "status": "answered",
+      "facts": [
+        "06:00 UTC"
+      ],
+      "citations": [
+        [
+          "backup",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "incident",
+    "question": "Incident report deadline?",
+    "expected": {
+      "status": "answered",
+      "facts": [
+        "45 minutes"
+      ],
+      "citations": [
+        [
+          "incident",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "retention",
+    "question": "Diagnostic data retention?",
+    "expected": {
+      "status": "answered",
+      "facts": [
+        "90 days"
+      ],
+      "citations": [
+        [
+          "retention",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cross",
+    "question": "VPN access and incident report?",
+    "expected": {
+      "status": "answered",
+      "facts": [
+        "MFA",
+        "45 minutes"
+      ],
+      "citations": [
+        [
+          "vpn",
+          1
+        ],
+        [
+          "incident",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "conflict",
+    "question": "Hotel ceiling budget?",
+    "expected": {
+      "status": "abstained",
+      "facts": [],
+      "citations": []
+    }
+  },
+  {
+    "id": "authorization",
+    "question": "Executive payroll review date?",
+    "scopes": [
+      "staff"
+    ],
+    "expected": {
+      "status": "abstained",
+      "facts": [],
+      "citations": []
+    }
+  },
+  {
+    "id": "expired",
+    "question": "Legacy token lifetime?",
+    "expected": {
+      "status": "abstained",
+      "facts": [],
+      "citations": []
+    }
+  },
+  {
+    "id": "out-of-scope",
+    "question": "Quantum banana cake recipe?",
+    "expected": {
+      "status": "abstained",
+      "facts": [],
+      "citations": []
+    }
+  }
+]
